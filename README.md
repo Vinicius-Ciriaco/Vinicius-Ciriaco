@@ -164,10 +164,6 @@ I enjoy understanding how things work under the hood and turning real problems i
   </picture>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinicius-Ciriaco&bg_color=08090D&color=A78BFA&line=8B5CF6&point=F4F3FA&area=true&area_color=8B5CF6&hide_border=true&radius=12&custom_title=CONTRIBUTION%20GRAPH" alt="Contribution Graph · Vinicius-Ciriaco" />
-</p>
-
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <h3><code>[06]</code>&nbsp; CONTRIBUTION_ACTIVITY</h3>
