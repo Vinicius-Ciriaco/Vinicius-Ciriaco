@@ -91,53 +91,13 @@ I enjoy understanding how things work under the hood and turning real problems i
 
 <table width="100%">
   <tr>
-    <td colspan="2" valign="top">
-      <sub><code>PRJ-00</code>&nbsp; · &nbsp;<code>FEATURED</code>&nbsp; · &nbsp;<code>STATUS: PUBLISHED</code></sub>
+    <td valign="top">
+      <sub><code>PRJ-01</code>&nbsp; · &nbsp;<code>FEATURED</code>&nbsp; · &nbsp;<code>STATUS: PUBLISHED</code></sub>
       <h3>PRAZOCERTO</h3>
       <p>Controle de vencimentos de documentos para pequenas e médias empresas — ASO, treinamentos de NR, CNH, alvará e AVCB — com painel, renovação com histórico, relatório Excel e alertas por e-mail.</p>
       <sub><b>STACK</b>&nbsp;&nbsp;Python · FastAPI · SQLAlchemy · React · TypeScript · Vite · pytest</sub>
       <br><br>
       <a href="https://github.com/Vinicius-Ciriaco/prazo-certo"><code>→ REPOSITÓRIO</code></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>PRJ-01</code>&nbsp; · &nbsp;<code>STATUS: BUILDING</code></sub>
-      <h3>NEXUS AI</h3>
-      <p>Projeto de agentes de inteligência artificial e automação.</p>
-      <sub><b>STACK</b>&nbsp;&nbsp;Em definição</sub>
-      <br><br>
-      <!-- EDITAR: link do repositório NEXUS AI -->
-      <a href="https://github.com/Vinicius-Ciriaco/nexus-ai"><code>→ REPOSITÓRIO</code></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>PRJ-02</code>&nbsp; · &nbsp;<code>STATUS: BUILDING</code></sub>
-      <h3>CLIPFORGE AI</h3>
-      <p>Ferramenta de processamento, edição e automação de vídeos.</p>
-      <sub><b>STACK</b>&nbsp;&nbsp;Next.js · FastAPI · FFmpeg · faster-whisper</sub>
-      <br><br>
-      <!-- EDITAR: link do repositório CLIPFORGE AI -->
-      <a href="https://github.com/Vinicius-Ciriaco/clipforge-ai"><code>→ REPOSITÓRIO</code></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>PRJ-03</code>&nbsp; · &nbsp;<code>STATUS: BUILDING</code></sub>
-      <h3>GUARDIÃO FINANCEIRO</h3>
-      <p>Projeto de organização e inteligência financeira.</p>
-      <sub><b>STACK</b>&nbsp;&nbsp;React · TypeScript · FastAPI · SQLAlchemy</sub>
-      <br><br>
-      <!-- EDITAR: link do repositório GUARDIÃO FINANCEIRO -->
-      <a href="https://github.com/Vinicius-Ciriaco/guardiao-financeiro"><code>→ REPOSITÓRIO</code></a>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>PRJ-04</code>&nbsp; · &nbsp;<code>STATUS: ONGOING</code></sub>
-      <h3>LAB / EXPERIMENTS</h3>
-      <p>Espaço para experimentos, estudos e protótipos.</p>
-      <sub><b>STACK</b>&nbsp;&nbsp;HTML · CSS · JavaScript · Python</sub>
-      <br><br>
-      <!-- EDITAR: link do repositório LAB / EXPERIMENTS -->
-      <a href="https://github.com/Vinicius-Ciriaco/lab"><code>→ REPOSITÓRIO</code></a>
     </td>
   </tr>
 </table>
