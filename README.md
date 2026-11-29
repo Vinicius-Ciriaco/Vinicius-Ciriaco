@@ -2,7 +2,7 @@
 
 ### 💻 Desenvolvimento • Sistemas • Automação
 
-📍 Brasil 🇧🇷 · **Aberto a oportunidades**
+📍 Cuiabá, Brasil 🇧🇷 · **Aberto a oportunidades**
 
 Profissional de tecnologia em constante evolução, com experiência em sistemas, operações, processos e tecnologia aplicada ao negócio.
 Atualmente direcionando minha carreira para **Análise de Sistemas, Desenvolvimento, Automação e Soluções Tecnológicas**.
