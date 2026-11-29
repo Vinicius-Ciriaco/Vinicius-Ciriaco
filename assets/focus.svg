@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="528" viewBox="0 0 1200 528" role="img" aria-labelledby="t d">
+  <title id="t">CURRENT FOCUS</title>
+  <desc id="d">Software Development; Systems &amp; Integration; Automation &amp; AI; Data &amp; Databases</desc>
+  <defs>
+    <radialGradient id="corner" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <g id="card">
+      <rect x="0.5" y="0.5" width="587" height="255" rx="14" fill="#11141C" stroke="#1E2230"/>
+      <rect x="0.5" y="0.5" width="587" height="255" rx="14" fill="url(#corner)"/>
+      <rect x="28" y="0" width="120" height="2" fill="url(#bar)"/>
+    </g>
+  </defs>
+  <style>
+    .s{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+    .idx{font-size:12px;letter-spacing:3px;fill:#5C6075}
+    .ttl{font-size:25px;font-weight:700;letter-spacing:2px;fill:#F4F3FA}
+    .dsc{font-size:17.5px;fill:#A9ADC1}
+    .tag{font-size:11px;letter-spacing:2.2px;fill:#8B5CF6}
+    .ico{fill:none;stroke:#A78BFA;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .dot{animation:dot 2.8s ease-in-out infinite}
+    @keyframes dot{0%,100%{opacity:.3}50%{opacity:1}}
+  </style>
+
+  <!-- 01 -->
+  <g transform="translate(0 0)">
+    <use href="#card"/>
+    <text class="m idx" x="28" y="48">01 / FOCUS</text>
+    <circle class="dot" cx="140" cy="44" r="3" fill="#A78BFA"/>
+    <g class="ico" transform="translate(512 24)">
+      <path d="M17 14L5 24L17 34"/><path d="M31 14L43 24L31 34"/><path d="M27 9L21 39"/>
+    </g>
+    <text class="s ttl" x="28" y="118">SOFTWARE DEVELOPMENT</text>
+    <rect x="28" y="136" width="40" height="2" fill="#8B5CF6"/>
+    <text class="s dsc" x="28" y="178">Desenvolvimento de aplicações, lógica,</text>
+    <text class="s dsc" x="28" y="204">APIs e soluções digitais.</text>
+    <text class="m tag" x="28" y="234">APPS · LOGIC · APIs</text>
+  </g>
+
+  <!-- 02 -->
+  <g transform="translate(612 0)">
+    <use href="#card"/>
+    <text class="m idx" x="28" y="48">02 / FOCUS</text>
+    <circle class="dot" cx="140" cy="44" r="3" fill="#A78BFA" style="animation-delay:.7s"/>
+    <g class="ico" transform="translate(512 24)">
+      <circle cx="8" cy="10" r="4"/><circle cx="40" cy="10" r="4"/><circle cx="24" cy="40" r="4"/><circle cx="24" cy="22" r="3"/>
+      <path d="M12 10H36"/><path d="M10.5 13.5L21.5 36.5"/><path d="M37.5 13.5L26.5 36.5"/><path d="M24 25V36"/>
+    </g>
+    <text class="s ttl" x="28" y="118">SYSTEMS &amp; INTEGRATION</text>
+    <rect x="28" y="136" width="40" height="2" fill="#8B5CF6"/>
+    <text class="s dsc" x="28" y="178">Sistemas, integrações, arquitetura</text>
+    <text class="s dsc" x="28" y="204">e otimização de processos.</text>
+    <text class="m tag" x="28" y="234">SYSTEMS · INTEGRATIONS · PROCESS</text>
+  </g>
+
+  <!-- 03 -->
+  <g transform="translate(0 272)">
+    <use href="#card"/>
+    <text class="m idx" x="28" y="48">03 / FOCUS</text>
+    <circle class="dot" cx="140" cy="44" r="3" fill="#A78BFA" style="animation-delay:1.4s"/>
+    <g class="ico" transform="translate(512 24)">
+      <rect x="12" y="12" width="24" height="24" rx="4"/>
+      <path d="M19 4V12M29 4V12M19 36V44M29 36V44M4 19H12M4 29H12M36 19H44M36 29H44"/>
+      <path d="M24 18L26 22.5L30.5 24L26 25.5L24 30L22 25.5L17.5 24L22 22.5Z" fill="#A78BFA" stroke-width="1"/>
+    </g>
+    <text class="s ttl" x="28" y="118">AUTOMATION &amp; AI</text>
+    <rect x="28" y="136" width="40" height="2" fill="#8B5CF6"/>
+    <text class="s dsc" x="28" y="178">Automação, IA aplicada e desenvolvimento</text>
+    <text class="s dsc" x="28" y="204">assistido por inteligência artificial.</text>
+    <text class="m tag" x="28" y="234">AUTOMATION · APPLIED AI · AI-ASSISTED DEV</text>
+  </g>
+
+  <!-- 04 -->
+  <g transform="translate(612 272)">
+    <use href="#card"/>
+    <text class="m idx" x="28" y="48">04 / FOCUS</text>
+    <circle class="dot" cx="140" cy="44" r="3" fill="#A78BFA" style="animation-delay:2.1s"/>
+    <g class="ico" transform="translate(512 24)">
+      <ellipse cx="24" cy="11" rx="15" ry="5.5"/>
+      <path d="M9 11V37A15 5.5 0 0 0 39 37V11"/>
+      <path d="M9 24A15 5.5 0 0 0 39 24"/>
+    </g>
+    <text class="s ttl" x="28" y="118">DATA &amp; DATABASES</text>
+    <rect x="28" y="136" width="40" height="2" fill="#8B5CF6"/>
+    <text class="s dsc" x="28" y="178">SQL, consultas, organização, análise</text>
+    <text class="s dsc" x="28" y="204">e estruturação de dados.</text>
+    <text class="m tag" x="28" y="234">SQL · QUERIES · DATA STRUCTURE</text>
+  </g>
+</svg>
