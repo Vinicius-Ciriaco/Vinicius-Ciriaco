@@ -10,9 +10,7 @@ Resolvendo problemas reais de sistemas, automatizando rotinas com Python e const
 
 ## Sobre
 
-- Mais de 9 anos em um hospital de alta complexidade, hoje no suporte N1 de plataformas educacionais (LMS e Lyceum): cerca de 80 atendimentos por semana e mais de 40 cursos configurados. Antes, sistemas hospitalares (Tasy e MV), incluindo a migração MV → Tasy como multiplicador.
-- Automação de tarefas e manipulação de arquivos com Python (OpenCV, geração de PowerPoint e documentos), além de rotinas em Windows, Linux e planilhas de controle operacional.
-- Soluções web construídas com IA (Claude Code, Lovable, Supabase e Vercel), transformando necessidades do dia a dia em produtos que funcionam.
+Trabalho com suporte técnico e plataformas educacionais e gosto de transformar tarefas repetitivas em ferramentas e automações, usando Python, JavaScript e IA. Sigo estudando e aprendendo algo novo a cada projeto.
 
 ## Construindo com IA
 
