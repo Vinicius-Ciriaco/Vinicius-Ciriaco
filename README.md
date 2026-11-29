@@ -141,12 +141,12 @@ I enjoy understanding how things work under the hood and turning real problems i
     <img src="https://img.shields.io/badge/LINKEDIN-11141C?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:vinicius.ciriaco.ti@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-11141C?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" />
+  <a href="mailto:vinicius_ciriaco@hotmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-11141C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQTc4QkZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE0IiByeD0iMiIvPjxwYXRoIGQ9Ik0zIDdsOSA2IDktNiIvPjwvc3ZnPg%3D%3D" alt="Email" />
   </a>
 </p>
 
-<p align="center"><sub><code>vinicius.ciriaco.ti@gmail.com</code></sub></p>
+<p align="center"><sub><code>vinicius_ciriaco@hotmail.com</code></sub></p>
 
 <br>
 
