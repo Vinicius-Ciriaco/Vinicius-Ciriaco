@@ -53,33 +53,7 @@ I have **9+ years of experience at A.C.Camargo Cancer Center**, working with aca
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3><code>[03]</code>&nbsp; EXPERIENCE</h3>
-
-```text
-2025 — 2026   Assistente Educacional · Suporte N1
-              A.C.Camargo Cancer Center · Núcleo de Ensino Digital
-              LMS e Lyceum · ~80 atendimentos/semana · ferramentas internas
-
-2019 — 2025   Assistente de Atendimento
-              A.C.Camargo Cancer Center
-              Tasy, MV, Salesforce · faturamento · implantação do Tasy
-
-2017 — 2019   Mensageiro Administrativo
-              A.C.Camargo Cancer Center · recepção e internação (MV)
-```
-
-<h3><code>[04]</code>&nbsp; EDUCATION</h3>
-
-```text
-2026 — 2029   Engenharia de Software (bacharelado, EAD) · Cruzeiro do Sul   [cursando]
-2023 — 2025   Análise e Desenvolvimento de Sistemas · UNINOVE              [concluído]
-
-certs         Enap — Governança de Dados · LGPD · Scrum · IA Generativa · Ética em IA
-```
-
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-<h3><code>[05]</code>&nbsp; TECH_STACK</h3>
+<h3><code>[03]</code>&nbsp; TECH_STACK</h3>
 
 <table width="100%">
   <tr>
@@ -147,7 +121,7 @@ certs         Enap — Governança de Dados · LGPD · Scrum · IA Generativa ·
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3><code>[06]</code>&nbsp; FEATURED_PROJECTS</h3>
+<h3><code>[04]</code>&nbsp; FEATURED_PROJECTS</h3>
 
 <table width="100%">
   <tr>
@@ -164,7 +138,7 @@ certs         Enap — Governança de Dados · LGPD · Scrum · IA Generativa ·
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3><code>[07]</code>&nbsp; GITHUB_ACTIVITY</h3>
+<h3><code>[05]</code>&nbsp; GITHUB_ACTIVITY</h3>
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Vinicius-Ciriaco/Vinicius-Ciriaco/output/snake-dark.svg" alt="Contribution activity · Vinicius-Ciriaco" />
@@ -172,7 +146,7 @@ certs         Enap — Governança de Dados · LGPD · Scrum · IA Generativa ·
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3><code>[08]</code>&nbsp; CONNECT</h3>
+<h3><code>[06]</code>&nbsp; CONNECT</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinicius-ciriaco-ti/"><img src="./assets/linkedin.svg" height="40" alt="LinkedIn" /></a>
