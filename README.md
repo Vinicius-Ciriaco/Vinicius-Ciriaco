@@ -167,11 +167,6 @@ certs         Enap — Governança de Dados · LGPD · Scrum · IA Generativa ·
 <h3><code>[07]</code>&nbsp; GITHUB_ACTIVITY</h3>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vinicius-Ciriaco&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=C9D1D9&ring_color=8B949E&custom_title=STATS" alt="GitHub Stats · Vinicius-Ciriaco" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinicius-Ciriaco&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9&custom_title=TOP%20LANGUAGES" alt="Top Languages · Vinicius-Ciriaco" />
-</p>
-
-<p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Vinicius-Ciriaco/Vinicius-Ciriaco/output/snake-dark.svg" alt="Contribution activity · Vinicius-Ciriaco" />
 </p>
 
