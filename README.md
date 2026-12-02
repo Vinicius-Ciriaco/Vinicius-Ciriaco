@@ -16,9 +16,7 @@
 
 <h3><code>[01]</code>&nbsp; ABOUT_ME</h3>
 
-Sou **Vinicius Ciriaco**, tecnólogo em Análise e Desenvolvimento de Sistemas e estudante de Engenharia de Software. Trabalho com **sistemas, automação, dados e IA aplicada** — transformando problemas reais em ferramentas web, automações e protótipos construídos com apoio de IA.
-
-Tenho **mais de 9 anos de experiência no A.C.Camargo Cancer Center**, com sistemas acadêmicos e hospitalares, suporte a usuários e implantação de sistemas.
+Sou **Vinicius Ciriaco**, tecnólogo em Análise e Desenvolvimento de Sistemas e estudante de Engenharia de Software. Construo **ferramentas web, APIs, automações e protótipos com apoio de IA** — sempre partindo de um problema real.
 
 ```text
 > whoami
@@ -35,21 +33,21 @@ Tenho **mais de 9 anos de experiência no A.C.Camargo Cancer Center**, com siste
 <summary><sub><code>EN</code>&nbsp; Read in English</sub></summary>
 <br>
 
-I'm **Vinicius Ciriaco**, a Systems Analysis and Development graduate currently studying Software Engineering. I work with **systems, automation, data and applied AI** — turning real problems into web tools, automations and prototypes built with the help of AI.
-
-I have **9+ years of experience at A.C.Camargo Cancer Center**, working with academic and hospital systems, user support and system rollouts.
+I'm **Vinicius Ciriaco**, a Systems Analysis and Development graduate studying Software Engineering. I build **web tools, APIs, automations and AI-assisted prototypes** — always starting from a real problem.
 
 </details>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-<h3><code>[02]</code>&nbsp; HIGHLIGHTS</h3>
+<h3><code>[02]</code>&nbsp; WHAT_I_BUILD</h3>
 
-- **Ferramentas web com IA** — editores de e-mail, gerador de cronogramas (Excel → PDF) e um portal interno, adotados pela equipe. O gerador de convites reduziu o envio de cada curso de **8–10 h para ~1h30**.
-- **LMS** — **40+ cursos** configurados; meu modelo de página em HTML/CSS virou ponto de partida para a padronização dos cursos.
-- **Sistema acadêmico** — **40+ cursos** livres e de pós lato sensu cadastrados no Lyceum, na troca do sistema anterior.
-- **Dados** — tratamento de dados em planilhas e painel financeiro interativo para coordenadores de curso.
-- **Implantação do Tasy** — multiplicador na migração do MV, com **12–14 pessoas** treinadas.
+- **Web tools** — aplicações em HTML, CSS e JavaScript puro: editores com pré-visualização, geradores de documentos, importação de dados do Excel e exportação em PDF.
+- **Backend & APIs** — Python com FastAPI e SQLAlchemy, autenticação por cookie httpOnly e testes automatizados com pytest.
+- **Frontend** — interfaces em React com TypeScript e Vite.
+- **Data** — SQL (consultas, filtros e JOINs), tratamento de CSV e planilhas, painéis interativos.
+- **Automation** — scripts em Python, PowerShell e .bat para tarefas no Windows.
+- **LMS** — configuração de cursos e páginas customizadas em HTML/CSS.
+- **AI-assisted dev** — uso de IA para especificar, gerar, testar e corrigir código.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
